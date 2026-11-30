@@ -1607,13 +1607,17 @@
         }
         .modal-panel {
             width: 100%;
-            max-width: 680px;
+            max-width: 720px;
             max-height: 90vh;
             overflow-y: auto;
+            overscroll-behavior: contain;
             padding: 24px;
             display: flex;
             flex-direction: column;
             gap: 14px;
+        }
+        .modal-panel > * {
+            flex-shrink: 0;
         }
         .modal-head {
             display: flex;
@@ -1639,25 +1643,26 @@
             transform: translate(-1px, -1px);
         }
         .modal-media {
+            flex-shrink: 0;
             width: 100%;
             border: 3px solid var(--ink);
             background-color: var(--paper);
             background-image: radial-gradient(var(--tone) 1px, transparent 1px);
             background-size: 9px 9px;
-            padding: 12px;
+            padding: 14px;
             display: flex;
             align-items: center;
             justify-content: center;
-            overflow: hidden;
         }
         .modal-media img {
+            display: block;
             max-width: 100%;
-            max-height: 420px;
+            max-height: min(46vh, 380px);
             width: auto;
             height: auto;
             object-fit: contain;
-            border: 2px solid var(--ink);
-            box-shadow: 3px 3px 0 var(--ink);
+            border: 2.5px solid var(--ink);
+            box-shadow: 4px 4px 0 var(--ink);
             background: var(--panel);
         }
         .modal-desc {
@@ -1725,6 +1730,16 @@
             color: var(--red);
         }
         @media (max-width: 560px) {
+            .modal-panel {
+                padding: 18px 16px;
+                gap: 12px;
+            }
+            .modal-media {
+                padding: 10px;
+            }
+            .modal-media img {
+                max-height: min(40vh, 280px);
+            }
             .modal-case-meta {
                 grid-template-columns: 1fr;
             }
@@ -4621,6 +4636,8 @@
                 }
 
                 modal.classList.add('open');
+                const modalPanelEl = modal.querySelector('.modal-panel');
+                if (modalPanelEl) modalPanelEl.scrollTop = 0;
                 document.body.style.overflow = 'hidden';
             };
 
