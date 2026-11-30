@@ -1664,6 +1664,71 @@
             color: var(--mute);
             font-size: 0.96rem;
         }
+        .modal-case {
+            background: var(--paper);
+            border: 2.5px solid var(--ink);
+            box-shadow: 4px 4px 0 var(--ink);
+            padding: 14px 16px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .modal-case-meta {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px 14px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed var(--ink);
+        }
+        .modal-case-pill {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .modal-case-label {
+            font-family: var(--font-display);
+            font-size: 0.92rem;
+            letter-spacing: 0.08em;
+            color: var(--red);
+            line-height: 1.15;
+        }
+        .modal-case-val {
+            font-size: 0.86rem;
+            font-weight: 700;
+            color: var(--ink);
+            line-height: 1.4;
+        }
+        .modal-case-points-wrap {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .modal-case-points {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .modal-case-points li {
+            position: relative;
+            padding-left: 16px;
+            font-size: 0.88rem;
+            color: var(--ink);
+            line-height: 1.48;
+        }
+        .modal-case-points li::before {
+            content: '▶';
+            position: absolute;
+            left: 0;
+            top: 2px;
+            font-size: 0.65rem;
+            color: var(--red);
+        }
+        @media (max-width: 560px) {
+            .modal-case-meta {
+                grid-template-columns: 1fr;
+            }
+        }
         .modal-foot {
             display: flex;
             flex-wrap: wrap;
@@ -3266,6 +3331,12 @@
                     data-img="images/project-sikorpri-lds.jpg"
                     data-desc="Sistem Informasi Persuratan, Disposisi Berjenjang &amp; Arsip Digital DP KORPRI Kab. Banjar: agenda otomatis, paraf &amp; TTD QR publik, serta label barcode 1D+QR sesuai Perbup Banjar No. 10/2024."
                     data-desc-en="Electronic Letter, Tiered Disposition &amp; Digital Archive System for DP KORPRI Banjar Regency: automated agenda, public QR verification, and 1D+QR barcode archiving."
+                    data-role="Full-Stack Developer"
+                    data-role-en="Full-Stack Developer"
+                    data-impact="Sistem Internal DP KORPRI Kab. Banjar · Sesuai Perbup No. 10/2024"
+                    data-impact-en="DP KORPRI Banjar Regency Internal System · Perbup No. 10/2024"
+                    data-points="Penomoran &amp; buku agenda surat masuk/keluar otomatis secara digital|Alur paraf, disposisi berjenjang, serta verifikasi TTD berbasis QR publik|Cetak label arsip barcode 1D + QR untuk pelacakan berkas fisik secara cepat"
+                    data-points-en="Automated digital numbering and incoming/outgoing mail ledger|Tiered disposition workflow, approval routing, and public QR signature verification|Printable 1D + QR archive barcode labels for fast physical document tracking"
                     data-tags="PHP 8,MySQL,Tailwind,QR &amp; Barcode"
                     data-link=""
                 >
@@ -3298,6 +3369,12 @@
                     data-img="images/project-korpri.jpg"
                     data-desc="Sistem Informasi Layanan Usulan Keanggotaan KORPRI. Portal terpadu untuk mendigitalkan layanan, administrasi, dan kesejahteraan anggota KORPRI."
                     data-desc-en="KORPRI Membership Proposal Information System. An integrated portal to digitize member services, administration, and welfare."
+                    data-role="Full-Stack Developer (Laravel &amp; Livewire)"
+                    data-role-en="Full-Stack Developer (Laravel &amp; Livewire)"
+                    data-impact="Digitalisasi Layanan Usulan &amp; Administrasi Anggota KORPRI"
+                    data-impact-en="Digitizing KORPRI Member Proposals &amp; Administrative Services"
+                    data-points="Portal pengajuan usulan keanggotaan &amp; kesejahteraan terpusat lintas unit|Pembaruan status usulan secara reaktif tanpa reload menggunakan Livewire|Validasi berkas &amp; pelacakan riwayat layanan anggota secara terstruktur"
+                    data-points-en="Centralized membership &amp; welfare proposal portal across government units|Reactive proposal status updates without full page reloads via Livewire|Structured document verification and end-to-end service history tracking"
                     data-tags="Laravel,Livewire,MySQL,Tailwind"
                     data-link=""
                 >
@@ -3330,6 +3407,12 @@
                     data-img="images/duta-korpri.jpg"
                     data-desc="Sistem Informasi Duta KORPRI: platform kompetisi berstandar profesional mulai dari pendaftaran, penilaian, hingga penetapan juara."
                     data-desc-en="KORPRI Ambassador Information System: a professional competition platform covering registration, judging, and winner selection."
+                    data-role="Full-Stack Developer (Laravel &amp; MySQL)"
+                    data-role-en="Full-Stack Developer (Laravel &amp; MySQL)"
+                    data-impact="Platform Kompetisi &amp; Seleksi Duta KORPRI Terpadu"
+                    data-impact-en="Integrated KORPRI Ambassador Competition &amp; Selection Platform"
+                    data-points="Pendaftaran peserta dan verifikasi berkas administrasi secara online|Panel penilaian juri multi-kriteria dengan perhitungan skor otomatis|Rekap peringkat transparan hingga penetapan pemenang tiap kategori"
+                    data-points-en="Online participant registration and administrative document screening|Multi-criteria jury scoring dashboard with automated score aggregation|Transparent leaderboard recap through final category winner selection"
                     data-tags="Laravel,PHP,MySQL"
                     data-link=""
                 >
@@ -3361,6 +3444,12 @@
                     data-img="images/kasflow-app.jpg"
                     data-desc="Manajemen arus kas pribadi: catat pemasukan, pengeluaran, dan pantau kesehatan finansial secara real-time."
                     data-desc-en="Personal cash flow manager: record income, expenses, and monitor your financial health in real time."
+                    data-role="Frontend Engineer (React &amp; TypeScript)"
+                    data-role-en="Frontend Engineer (React &amp; TypeScript)"
+                    data-impact="Aplikasi Web Publik · Pemantauan Arus Kas Real-Time"
+                    data-impact-en="Public Web App · Real-Time Personal Cash Flow Tracking"
+                    data-points="Pencatatan transaksi pemasukan &amp; pengeluaran cepat berbasis kategori|Ringkasan saldo, tren bulanan, dan indikator kesehatan finansial real-time|Antarmuka responsif dan ringan dibangun dengan TypeScript yang type-safe"
+                    data-points-en="Fast categorized income and expense transaction logging|Live balance summary, monthly trends, and financial health indicators|Responsive, lightweight UI built with type-safe React and TypeScript"
                     data-tags="React,TypeScript,Tailwind"
                     data-link="https://kyraaa-dev.github.io/kasflow-app/"
                     data-link-label="Live Demo ▶"
@@ -3394,6 +3483,12 @@
                     data-img="images/project-travel.png"
                     data-desc="Asisten perjalanan AI untuk menjelajahi Indonesia: dilengkapi Itinerary Studio interaktif, ekspor PDF, eksplorasi destinasi, hingga cuaca real-time."
                     data-desc-en="AI travel assistant for exploring Indonesia: featuring an interactive Itinerary Studio, PDF export, destination discovery, and real-time weather."
+                    data-role="Full-Stack &amp; AI Integration (React · Vercel)"
+                    data-role-en="Full-Stack &amp; AI Integration (React · Vercel)"
+                    data-impact="Aplikasi Web Publik · Perencana Wisata AI Indonesia"
+                    data-impact-en="Public Web App · AI Travel Planner for Indonesia"
+                    data-points="Itinerary Studio interaktif bertenaga AI untuk menyusun rencana perjalanan|Integrasi informasi cuaca real-time dan kurasi destinasi seluruh Indonesia|Fitur ekspor rencana perjalanan ke PDF siap simpan dan bagikan"
+                    data-points-en="AI-powered interactive Itinerary Studio for custom trip planning|Real-time weather integration paired with curated Indonesian destinations|One-click PDF itinerary export ready to save and share offline"
                     data-tags="React,AI API,Vercel"
                     data-link="https://project-travel-six.vercel.app/"
                     data-link-label="Live Demo ▶"
@@ -3427,6 +3522,12 @@
                     data-img="images/project-emutz.png"
                     data-desc="Rekapitulasi pemesanan seragam & atribut Mutz ASN per SKPD: pencatatan pesanan, manajemen stok & retur, cetak kwitansi, dan ekspor laporan data."
                     data-desc-en="ASN Mutz uniform & attribute ordering system per government unit: order tracking, stock & return management, receipt printing, and report export."
+                    data-role="Full-Stack Developer (Laravel &amp; MySQL)"
+                    data-role-en="Full-Stack Developer (Laravel &amp; MySQL)"
+                    data-impact="Rekap Pemesanan &amp; Distribusi Seragam ASN per SKPD"
+                    data-impact-en="ASN Uniform Ordering &amp; Distribution Recap Across Departments"
+                    data-points="Pencatatan pemesanan seragam &amp; atribut Mutz ASN terstruktur per SKPD|Kontrol stok ukuran, pencatatan retur, serta penyesuaian distribusi otomatis|Cetak kwitansi transaksi dan ekspor laporan rekap siap audit"
+                    data-points-en="Structured ASN Mutz uniform &amp; attribute ordering per government agency|Size inventory control, return logging, and automated distribution reconciliation|Printable transaction receipts and audit-ready summary report exports"
                     data-tags="Laravel,MySQL,Export"
                     data-link="https://github.com/kyraaa-dev/aplikasi-rekap-pemesanan"
                     data-link-label="Lihat Repo ▶"
@@ -3573,6 +3674,22 @@
             </div>
             <h3 id="modalTitle"></h3>
             <p class="modal-desc" id="modalDesc"></p>
+            <div class="modal-case" id="modalCase" style="display:none;">
+                <div class="modal-case-meta">
+                    <div class="modal-case-pill">
+                        <span class="modal-case-label" id="modalRoleLabel">PERAN</span>
+                        <span class="modal-case-val" id="modalRole"></span>
+                    </div>
+                    <div class="modal-case-pill">
+                        <span class="modal-case-label" id="modalImpactLabel">CAKUPAN &amp; DAMPAK</span>
+                        <span class="modal-case-val" id="modalImpact"></span>
+                    </div>
+                </div>
+                <div class="modal-case-points-wrap">
+                    <span class="modal-case-label" id="modalFeaturesLabel">FITUR &amp; SOLUSI UTAMA</span>
+                    <ul class="modal-case-points" id="modalPoints"></ul>
+                </div>
+            </div>
             <div class="tag-list" id="modalTags"></div>
             <div class="modal-foot">
                 <a href="#" target="_blank" rel="noopener noreferrer" class="btn" id="modalLink" style="display:none;">LIHAT ▶</a>
@@ -3959,6 +4076,11 @@
                     },
                     previewAlt: 'Pratinjau',
                     openFallback: 'BUKA ▶',
+                    modalRole: 'PERAN',
+                    modalImpact: 'CAKUPAN & DAMPAK',
+                    modalFeatures: 'FITUR & SOLUSI UTAMA',
+                    modalInternalDone: 'Sistem Internal Instansi · Selesai',
+                    modalInternalActive: 'Sistem Internal · Dalam Pengembangan',
                     copiedPrefix: 'Email disalin: ',
                     sfxCopied: 'コピー!'
                 },
@@ -3991,6 +4113,11 @@
                     },
                     previewAlt: 'Preview',
                     openFallback: 'OPEN ▶',
+                    modalRole: 'ROLE',
+                    modalImpact: 'SCOPE & IMPACT',
+                    modalFeatures: 'KEY FEATURES & SOLUTIONS',
+                    modalInternalDone: 'Internal GovTech System · Completed',
+                    modalInternalActive: 'Internal System · In Development',
                     copiedPrefix: 'Email copied: ',
                     sfxCopied: 'COPIED!'
                 }
@@ -4396,12 +4523,19 @@
                 });
             });
 
-            // Full-Page Manga Reader Modal (Projects & Certificates)
+            // Full-Page Manga Reader Modal (Projects & Certificates + Case-Study Highlights)
             const modalClose = modalCloseBtn;
             const modalStamp = document.getElementById('modalStamp');
             const modalImg = document.getElementById('modalImg');
             const modalTitle = document.getElementById('modalTitle');
             const modalDesc = document.getElementById('modalDesc');
+            const modalCase = document.getElementById('modalCase');
+            const modalRoleLabel = document.getElementById('modalRoleLabel');
+            const modalRole = document.getElementById('modalRole');
+            const modalImpactLabel = document.getElementById('modalImpactLabel');
+            const modalImpact = document.getElementById('modalImpact');
+            const modalFeaturesLabel = document.getElementById('modalFeaturesLabel');
+            const modalPoints = document.getElementById('modalPoints');
             const modalTags = document.getElementById('modalTags');
             const modalLink = document.getElementById('modalLink');
             const modalSoon = document.getElementById('modalSoon');
@@ -4430,6 +4564,32 @@
                 modalTitle.textContent = data.title || '';
                 modalDesc.textContent = data.desc || '';
 
+                if (modalCase) {
+                    const hasCase = Boolean((data.role && data.role.trim()) || (data.impact && data.impact.trim()) || (data.points && data.points.trim()));
+                    if (hasCase) {
+                        if (modalRoleLabel) modalRoleLabel.textContent = ui.modalRole;
+                        if (modalRole) modalRole.textContent = data.role || '';
+                        if (modalImpactLabel) modalImpactLabel.textContent = ui.modalImpact;
+                        if (modalImpact) modalImpact.textContent = data.impact || '';
+                        if (modalFeaturesLabel) modalFeaturesLabel.textContent = ui.modalFeatures;
+                        if (modalPoints) {
+                            modalPoints.textContent = '';
+                            const fragPts = document.createDocumentFragment();
+                            (data.points || '').split('|').forEach((pt) => {
+                                const cleanPt = pt.trim();
+                                if (!cleanPt) return;
+                                const li = document.createElement('li');
+                                li.textContent = cleanPt;
+                                fragPts.appendChild(li);
+                            });
+                            modalPoints.appendChild(fragPts);
+                        }
+                        modalCase.style.display = 'flex';
+                    } else {
+                        modalCase.style.display = 'none';
+                    }
+                }
+
                 modalTags.textContent = '';
                 if (data.tags && data.tags.trim()) {
                     const frag = document.createDocumentFragment();
@@ -4455,8 +4615,8 @@
                 } else {
                     modalLink.style.display = 'none';
                     modalSoon.textContent = data.statusType === 'done'
-                        ? (currentLang === 'en' ? 'Completed' : 'Selesai')
-                        : (currentLang === 'en' ? 'Coming Soon' : 'Segera Hadir');
+                        ? ui.modalInternalDone
+                        : ui.modalInternalActive;
                     modalSoon.style.display = 'inline-block';
                 }
 
@@ -4473,6 +4633,9 @@
                         statusType: card.getAttribute('data-status-type'),
                         img: card.getAttribute('data-img'),
                         desc: getAttr(card, 'data-desc'),
+                        role: getAttr(card, 'data-role'),
+                        impact: getAttr(card, 'data-impact'),
+                        points: getAttr(card, 'data-points'),
                         tags: card.getAttribute('data-tags'),
                         link: card.getAttribute('data-link'),
                         linkLabel: getAttr(card, 'data-link-label')
